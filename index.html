@@ -1,523 +1,124 @@
-<!DOCTYPE html>
-<html lang="pt-br">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>4° Desafio Não Tem Garantia - Rio Grande 2026</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <style>
-        :root {
-            --primary: #ff5e00;
-            --primary-dark: #cc4b00;
-            --secondary: #0B132B; 
-            --bg-dark: #0B132B;
-            --light: #f8f9fa;
-            --accent: #00ff88; 
-            --text-gray: #aab0c4;
-        }
+<!DOCTYPE html>  <html lang="pt-BR">  
+<head>  
+<meta charset="UTF-8">  
+<meta name="viewport" content="width=device-width, initial-scale=1.0">  
+<title>Em Manutenção</title>  <style>  
+* {  
+    margin: 0;  
+    padding: 0;  
+    box-sizing: border-box;  
+    font-family: Arial, sans-serif;  
+}  
+  
+body {  
+    height: 100vh;  
+    background: url('img11.jpg') no-repeat center center/cover;  
+    display: flex;  
+    align-items: center;  
+    justify-content: center;  
+    color: #fff;  
+}  
+  
+.overlay {  
+    position: absolute;  
+    width: 100%;  
+    height: 100%;  
+    background: rgba(0,0,0,0.75);  
+    top: 0;  
+    left: 0;  
+}  
+  
+.container {  
+    position: relative;  
+    text-align: center;  
+    padding: 20px;  
+    max-width: 500px;  
+}  
+  
+.logo {  
+    font-size: 26px;  
+    font-weight: bold;  
+    margin-bottom: 15px;  
+}  
+  
+h1 {  
+    font-size: 38px;  
+    margin-bottom: 10px;  
+    letter-spacing: 2px;  
+}  
+  
+.sub {  
+    font-size: 14px;  
+    margin-bottom: 25px;  
+    color: #ccc;  
+}  
+  
+.highlight {  
+    color: #ff5a00;  
+    font-weight: bold;  
+    margin-bottom: 25px;  
+    font-size: 16px;  
+}  
+  
+.cta-box {  
+    background: rgba(255,255,255,0.05);  
+    border: 1px solid rgba(255,90,0,0.3);  
+    padding: 20px;  
+    border-radius: 12px;  
+    margin-bottom: 25px;  
+}  
+  
+.cta-box p {  
+    font-size: 14px;  
+    margin-bottom: 10px;  
+}  
+  
+.btn {  
+    background: #ff5a00;  
+    color: #fff;  
+    padding: 18px 25px;  
+    border-radius: 40px;  
+    text-decoration: none;  
+    font-weight: bold;  
+    display: inline-block;  
+    transition: 0.3s;  
+    font-size: 16px;  
+}  
+  
+.btn:hover {  
+    background: #e14e00;  
+}  
+  
+.footer {  
+    margin-top: 20px;  
+    font-size: 12px;  
+    color: #aaa;  
+}  
+</style>  </head>  <body>  <div class="overlay"></div>  <div class="container">  <div class="logo">GRUPO NÃO TEM GARANTIA</div>  
 
-        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
-        html { scroll-behavior: smooth; }
-        
-        body { 
-            background-color: var(--bg-dark);
-            color: #fff; 
-            overflow-x: hidden; 
-            -webkit-font-smoothing: antialiased; 
-        }
+<h1>EM MANUTENÇÃO</h1>  
 
-        a { text-decoration: none; }
-        input, select, textarea { font-size: 16px !important; }
+<div class="sub">  
+    Estamos ajustando os últimos detalhes.  
+</div>  
 
-        /* HEADER & NAV */
-        nav {
-            position: fixed; top: 0; width: 100%; height: 80px;
-            background: rgba(11, 19, 43, 0.95); display: flex; justify-content: center; align-items: center;
-            z-index: 1000; box-shadow: 0 4px 15px rgba(0,0,0,0.5); backdrop-filter: blur(5px);
-        }
-        .logo-img { max-height: 70px; width: auto; display: block; }
+<div class="highlight">  
+    VAGAS LIMITADAS  
+</div>  
 
-        /* HERO & CAROUSEL */
-        #hero {
-            position: relative; height: 100vh; width: 100%;
-            display: flex; flex-direction: column; justify-content: center; align-items: center;
-            color: #fff; text-align: center; padding: 80px 20px 20px 20px; overflow: hidden;
-        }
+<div class="cta-box">  
+    <p>Quer garantir sua vaga?</p>  
+    <p>Entre agora no WhatsApp e garanta sua inscrição.</p>  
+</div>  
 
-        .carousel {
-            position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 1;
-        }
+<a href="https://wa.me/5553999054506?text=Quero%20garantir%20minha%20vaga%20no%20Desafio%20N%C3%A3o%20Tem%20Garantia"   
+   class="btn" target="_blank">  
+    GARANTIR VAGA NO WHATSAPP  
+</a>  
 
-        .carousel img {
-            width: 100%; height: 100%; object-fit: cover; object-position: center; 
-            position: absolute; top: 0; left: 0;
-            opacity: 0; transition: opacity 1.2s ease-in-out; filter: brightness(0.4);
-        }
-
-        .carousel img.active { opacity: 1; }
-
-        .hero-content {
-            position: relative; z-index: 2; max-width: 800px; width: 100%; animation: fadeIn 1s ease-out;
-        }
-        
-        h1 { font-size: 3.5rem; line-height: 1.1; margin-bottom: 15px; text-transform: uppercase; text-shadow: 2px 2px 10px rgba(0,0,0,0.8); }
-        h2 { font-size: 1.5rem; margin-bottom: 15px; text-transform: uppercase; text-shadow: 2px 2px 10px rgba(225,94,0,0.9); }
-        .hero-date { font-size: 1.2rem; margin-bottom: 20px; font-weight: 300; letter-spacing: 2px; }
-
-        /* COUNTDOWN */
-        #countdown { display: flex; gap: 15px; margin: 30px auto; justify-content: center; flex-wrap: wrap; }
-        .time-box {
-            background: rgba(255, 94, 0, 0.9); padding: 10px 15px; border-radius: 8px;
-            min-width: 80px; text-align: center; box-shadow: 0 4px 10px rgba(0,0,0,0.3);
-        }
-        .time-box span { display: block; font-size: 2rem; font-weight: 800; line-height: 1; color: #fff; }
-        .time-box label { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1px; color: #fff; }
-
-        /* BUTTONS */
-        .btn {
-            padding: 16px 35px; border: none; border-radius: 50px;
-            font-size: 1rem; cursor: pointer; font-weight: 700;
-            transition: transform 0.2s, background-color 0.2s;
-            text-transform: uppercase; letter-spacing: 1px;
-            display: inline-block; -webkit-tap-highlight-color: transparent;
-        }
-        .btn-primary { background-color: var(--primary); color: #fff; box-shadow: 0 4px 15px rgba(255, 94, 0, 0.4); }
-        .btn-primary:hover { background-color: var(--primary-dark); transform: translateY(-2px); }
-        
-        /* SECTIONS */
-        section { padding: 80px 20px; max-width: 1200px; margin: 0 auto; }
-        .section-title { text-align: center; font-size: 2.2rem; margin-bottom: 40px; text-transform: uppercase; color: #fff; font-weight: 800; }
-        .section-title::after { content:''; display: block; width: 60px; height: 5px; background: var(--primary); margin: 15px auto; border-radius: 2px; }
-
-        /* CRONOGRAMA */
-        .schedule-container { display: flex; gap: 30px; flex-wrap: wrap; justify-content: center; }
-        .schedule-card {
-            background: #1c2541; padding: 30px; border-radius: 16px;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
-            flex: 1; min-width: 320px; max-width: 500px;
-            border-top: 6px solid var(--primary);
-        }
-        .schedule-card h3 { color: var(--primary); margin-bottom: 20px; font-size: 1.4rem; border-bottom: 1px solid #3a506b; padding-bottom: 10px; }
-        .schedule-card ul { list-style: none; }
-        .schedule-card ul li { margin-bottom: 12px; padding-left: 25px; position: relative; font-size: 1.05rem; color: #cfd8dc; }
-        .schedule-card ul li::before { content: '\f058'; font-family: 'Font Awesome 6 Free'; font-weight: 900; color: var(--primary); position: absolute; left: 0; font-size: 1rem; }
-
-        /* PATROCINADORES */
-        .sponsors-grid { 
-            display: grid; grid-template-columns: repeat(4, 1fr); gap: 15px; margin-bottom: 40px; 
-        }
-        .sponsor-box { 
-            background: rgba(255,255,255,0.05); height: 100px; display: flex; align-items: center; justify-content: center; 
-            border-radius: 8px; border: 1px solid rgba(255,255,255,0.1); transition: transform 0.3s, border-color 0.3s;
-            overflow: hidden; cursor: pointer;
-        }
-        .sponsor-box:hover { border-color: var(--primary); transform: translateY(-3px); background: rgba(255,255,255,0.1); }
-        .sponsor-box img { max-width: 100%; max-height: 100%; object-fit: contain; filter: grayscale(0%); transition: filter 0.3s; }
-        .sponsor-box:hover img { filter: grayscale(0%); }
-        .sponsor-master { grid-column: 1 / -1; height: 180px; background: rgba(255,255,255,0.08); border: 0px solid var(--primary); }
-        
-        /* INSCRIÇÕES CARDS */
-        .cards-container { display: flex; flex-wrap: wrap; gap: 25px; justify-content: center; }
-        .ticket-card { background: #F5F5F5; width: 100%; max-width: 340px; border-radius: 20px; overflow: hidden; box-shadow: 0 10px 25px rgba(0,0,0,0.4); display: flex; flex-direction: column; border: 1px solid rgba(255,255,255,0.05); }
-        .ticket-header { background: #2B1C44; color: #fff; padding: 25px 20px; text-align: center; }
-        .ticket-header h3 { font-size: 1.5rem; color: var(--primary); margin-bottom: 5px; }
-        .ticket-body { padding: 30px 20px; text-align: center; flex-grow: 1; color: #000; }
-        .price { font-size: 2.5rem; font-weight: 800; margin: 15px 0; color: var(--primary); }
-        .lote-badge { background: var(--accent); color: #004d26; padding: 6px 12px; border-radius: 4px; font-size: 0.75rem; font-weight: 800; text-transform: uppercase; }
-        .ticket-footer { padding: 0 20px 30px 20px; }
-        .btn-full { width: 100%; display: block; text-align: center; }
-
-        /* MODAL */
-        .modal { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.9); z-index: 2000; justify-content: center; align-items: start; overflow-y: auto; padding: 20px 10px; backdrop-filter: blur(5px); }
-        .modal-content { background: #fff; padding: 25px; border-radius: 15px; width: 100%; max-width: 480px; position: relative; margin-top: 20px; margin-bottom: 50px; color: #333; }
-        .close-btn { position: absolute; top: 15px; right: 20px; font-size: 2rem; color: #999; cursor: pointer; }
-        .form-group { margin-bottom: 18px; text-align: left; }
-        .form-group label { display: block; margin-bottom: 8px; font-weight: 700; font-size: 0.9rem; color: #333; }
-        .form-group input, .form-group select { width: 100%; padding: 12px 15px; border: 1px solid #ccc; border-radius: 8px; }
-
-        /* FOOTER */
-        footer { background: #000; color: #fff; text-align: center; padding: 60px 20px; border-top: 1px solid rgba(255,255,255,0.1); }
-        .social-btn { display: inline-flex; align-items: center; gap: 10px; background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); color: white; padding: 12px 30px; border-radius: 50px; margin-top: 20px; font-weight: bold; }
-
-        @media (max-width: 768px) {
-            h1 { font-size: 2.2rem; }
-            .section-title { font-size: 1.8rem; }
-            .sponsors-grid { grid-template-columns: 1fr 1fr; } 
-        }
-    </style>
-</head>
-<body>
-
-    <nav>
-        <img src="topo2.png" alt="Logo Evento" class="logo-img">
-    </nav>
-
-    <div id="hero">
-        <div class="carousel">
-            <img src="b1.JPEG" class="active">
-            <img src="b2.JPEG">
-            <img src="b3.JPEG">
-            <img src="b4.JPEG">
-            <img src="b5.JPEG">
-            <img src="b6.JPEG">
-            <img src="b7.JPEG">
-            <img src="b8.JPEG">
-            <img src="b9.JPEG">
-        </div>
-        <div class="hero-content">
-            <p class="hero-date">02 e 03 DE MAIO DE 2026</p>
-            <h1>4° Desafio Não Tem Garantia</h1>
-            <h2>Lote 2 encerra em</h2>            
-            
-            <div id="countdown">
-                <div class="time-box"><span id="days">00</span><label>Dias</label></div>
-                <div class="time-box"><span id="hours">00</span><label>Horas</label></div>
-                <div class="time-box"><span id="minutes">00</span><label>Min</label></div>
-                <div class="time-box"><span id="seconds">00</span><label>Seg</label></div>
-            </div>
-
-            <a href="#inscricao" class="btn btn-primary">Garanta sua Vaga</a>
-        </div>
-    </div>
-
-    <section id="cronograma">
-        <h2 class="section-title">Cronograma Oficial</h2>
-         <div class="schedule-container">
-            <div class="schedule-card">
-                <h3>Sábado (02/05) <br><small style="color:#aaa">Night Run</small></h3>
-                <ul>
-                    <li>Corrida: 5km e 10km</li>
-                    <li>Caminhada: 3km (Família)</li>
-                    <li>Música ao Vivo & Palestra "Atípicos"</li>
-                    <li>Maratoninha Kids & Inclusiva</li>
-                </ul>
-            </div>
-            <div class="schedule-card">
-                 <h3>Domingo (03/05) <br><small style="color:#aaa">MTB Day</small></h3>
-                <ul>
-                    <li>Ciclopasseio: 35km ou 65+km</li>
-                    <li>Rachão: Competição Valendo Dinheiro</li>
-                    <li>4 Pontos de Apoio e Seguro Atleta</li>
-                    <li>Cobertura Fotográfica e Seguro Atleta</li>
-                    <li>Área para Acampamento e Churrasqueiras</li>
-                </ul>
-            </div>
-        </div>
-    </section>
-
-    <section id="sponsors">
-        <h2 class="section-title">Nossos Parceiros</h2>
-        <div class="sponsors-grid">
-            <a href="https://www.instagram.com/gruponaotemgarantia?igsh=ajc2dG95dXgyZDZl" target="_blank" class="sponsor-box sponsor-master">
-                <img src="master1.png" alt="Patrocinador Master">
-            </a>
-            <a href="https://www.instagram.com/padarmazem?igsh=eW1tY20wenFoZjR3" target="_blank" class="sponsor-box">
-                <img src="apo1.png" alt="Patrocinador 1">
-            </a>
-            <a href="https://www.instagram.com/sasolarenergia?igsh=MXUzbWsxdzdremNrdA==" target="_blank" class="sponsor-box">
-                <img src="apo2.png" alt="Patrocinador 2">
-            </a>
-            <a href="https://www.instagram.com/emporio.da.bike?igsh=MWk2MmF4MHc4ZHY3eg==" target="_blank" class="sponsor-box">
-                <img src="apo3.png" alt="Patrocinador 3">
-            </a>
-            <a href="https://www.instagram.com/emporio.da.bike?igsh=MWk2MmF4MHc4ZHY3eg==" target="_blank" class="sponsor-box">
-                <img src="apo4.png" alt="Patrocinador 3">
-            </a>
-            <a href="https://www.instagram.com/rgslucarveiculos?igsh=MTlqZGVrenl1bzFhNw==" target="_blank" class="sponsor-box">
-                <img src="apo5.png" alt="Patrocinador 3">
-            </a>
-            <a href="https://www.instagram.com/materiaprimariograndesilvapaes?igsh=bmN6dDlibWF2Z29h" target="_blank" class="sponsor-box">
-                <img src="apo6.png" alt="Patrocinador 3">
-            </a>
-            <a href="https://www.instagram.com/ralpersonalizados?igsh=MXhiMG0xYWthY2xibA==" target="_blank" class="sponsor-box">
-                <img src="apo7.png" alt="Patrocinador 3">
-            </a>
-            <a href="https://www.instagram.com/gigalanchesquinta?igsh=eGQxaWY2enJpczM0" target="_blank" class="sponsor-box">
-                <img src="apo8.png" alt="Patrocinador 3">
-            </a>
-            <a href="https://www.instagram.com/lya.marchetotti?igsh=ZXR3YXdianB0dnJ0" target="_blank" class="sponsor-box">
-                <img src="apo9.png" alt="Patrocinador 3">
-            </a>            
-        </div>
-        <div style="text-align: center;"><button class="btn btn-primary" onclick="openModal('modalSponsor')">Seja um Apoiador</button></div>
-    </section>
-
-    <section id="inscricao">
-        <h2 class="section-title">Inscrições Abertas</h2>
-        <div style="text-align:center; margin-bottom:30px;">
-<a href="regulamentogntg.pdf" class="btn btn-primary" download>
-<i class="fa-solid fa-file-pdf"></i> Regulamento Oficial
-</a>
+<div class="footer">  
+    O desafio é real. A experiência é única.  
 </div>
-        <div class="cards-container">
-            <div class="ticket-card">
-                <div class="ticket-header"><h3>Night Run</h3><p>Corrida/Caminhada</p></div>
-                <div class="ticket-body">
-                    <span class="lote-badge">2º LOTE ATIVO - 16/02 a 15/03</span>
-                    <div class="price">R$ 75,00</div>
-                    <p>Caminhada 3km<br>Corrida 5 e 10km</p>
-                </div>
-                <div class="ticket-footer"><button class="btn btn-primary btn-full" onclick="openRegModal('Night Run', '75,00')">Inscrever-se</button></div>
-            </div>
 
-            <div class="ticket-card">
-                 <div class="ticket-header"><h3>MTB Day</h3><p>Bike</p></div>
-                <div class="ticket-body">
-                    <span class="lote-badge">2º LOTE ATIVO - 16/02 a 15/03</span>
-                    <div class="price">R$ 85,00</div>
-                    <p>Passeio ou Competição</p>
-                </div>
-                <div class="ticket-footer"><button class="btn btn-primary btn-full" onclick="openRegModal('MTB Day', '85,00')">Inscrever-se</button></div>
-            </div>
-
-            <div class="ticket-card">
-                <div class="ticket-header"><h3>Dupla Prova</h3><p>Corrida e Pedal</p></div>
-                 <div class="ticket-body">
-                    <span class="lote-badge">2º LOTE ATIVO - 16/01 a 15/03</span>
-                    <div class="price">R$ 150,00</div>
-                    <p>Combo Sábado + Domingo</p>
-                </div>
-                <div class="ticket-footer"><button class="btn btn-primary btn-full" onclick="openRegModal('Dupla Prova', '150,00')">Inscrever-se</button></div>
-            </div>
-
-            <div class="ticket-card">
-                <div class="ticket-header"><h3>Rachão</h3><p>Competição (Open)</p></div>
-                <div class="ticket-body">
-                    <span class="lote-badge">VALOR FIXO</span>
-                    <div class="price">R$ 95,00</div>
-                    <p>Valendo Dinheiro - Pedal 55km</p>
-                </div>
-                <div class="ticket-footer"><button class="btn btn-primary btn-full" onclick="openRegModal('Rachão Open', '95,00')">Inscrever-se</button></div>
-            </div>
-             
-             <div class="ticket-card">
-                <div class="ticket-header"><h3>Rachão Duplo</h3><p>Competição Dupla</p></div>
-                <div class="ticket-body">
-                    <span class="lote-badge">VALOR FIXO</span>
-                    <div class="price">R$ 160,00</div>
-                    <p>Valendo Dinheiro - Corrida + Pedal 55km</p>
-                </div>
-                <div class="ticket-footer"><button class="btn btn-primary btn-full" onclick="openRegModal('Rachão Duplo', '160,00')">Inscrever-se</button></div>
-            </div>           
-        </div>
-    </section>
-
-    <footer>
-        <h3>Grupo Não Tem Garantia</h3>
-        <p>Rio Grande/RS - 2026</p>
-        <a href="https://www.instagram.com/gruponaotemgarantia" target="_blank" class="social-btn"><i class="fab fa-instagram"></i> Siga no Instagram</a>
-    </footer>
-
-    <div id="modalReg" class="modal">
-        <div class="modal-content">
-            <span class="close-btn" onclick="closeModal('modalReg')">&times;</span>
-            <h3>Inscrição: <span id="regTitle"></span></h3>
-            <p id="regPrice" style="color: var(--primary); font-weight: 800; font-size:1.5rem; margin-bottom: 20px;"></p>
-            
-         <form id="formReg" onsubmit="sendRegistration(event)">
-    <input type="hidden" id="reg_modalidade">
-    <input type="hidden" id="reg_valor">
-    <input type="hidden" id="reg_lote"> <div id="dynamic-inputs"></div>
-
-                <div class="form-group"><label>Nome Completo:</label><input type="text" id="reg_nome" required></div>
-                <div class="form-group"><label>CPF:</label><input type="text" id="reg_cpf" required></div>
-                <div class="form-group"><label>WhatsApp (com DDD):</label><input type="tel" id="reg_whatsapp" required placeholder="53999999999"></div>
-                <div class="form-group"><label>Data Nascimento:</label><input type="date" id="reg_nascimento" required></div>
-                <div class="form-group"><label>Telefone de Emergência:</label><input type="tel" id="reg_whatsemerg" required> </div>
-                <div class="form-group"><label>Equipe / Grupo:</label><input type="text" id="reg_equipe" placeholder="Opcional"></div>                
-                
-                <div class="form-group"><label>Pagamento:</label>
-                    <select id="reg_pagamento" required onchange="checkPaymentMethod()">
-                        <option value="">Selecione...</option>
-                        <option value="Pix">Pix (Copia e Cola)</option>
-                        <option value="Whatsapp">Whatsapp (Combinar)</option>
-                    </select>
-                </div>
-
-                <div id="pixArea" style="display:none; background:#f1fff4; padding:15px; border-radius:8px; margin-top:10px; border:1px dashed #4caf50; text-align:center;">
-                    <p style="font-size:0.8rem; color:#2e7d32; font-weight:bold;">Chave Pix Recebedor: Marilíce da Silva de Souza</p>
-                    <div id="pixKey" style="word-break:break-all; font-family:monospace; font-size:0.75rem; padding:10px; background:#fff; margin:10px 0; border:1px solid #ddd;">ddb1fddf-9a52-4b24-9a86-77d938961caa</div>
-                    <button type="button" class="btn btn-primary" style="padding:5px 15px; font-size:0.8rem" onclick="copyPix()">Copiar Chave</button>
-                </div>
-
-                <button type="submit" class="btn btn-primary btn-full" style="margin-top: 20px;">Finalizar e Enviar</button>
-            </form>
-        </div>
-    </div>
-
-    <div id="modalSponsor" class="modal">
-        <div class="modal-content">
-            <span class="close-btn" onclick="closeModal('modalSponsor')">&times;</span>
-            <h3>Seja um Apoiador</h3>
-            <form onsubmit="sendSponsor(event)">
-                <div class="form-group"><label>Nome:</label><input type="text" id="sp_nome" required></div>
-                <div class="form-group"><label>Empresa:</label><input type="text" id="sp_empresa" required></div>
-                <button type="submit" class="btn btn-primary btn-full">Enviar Proposta</button>
-            </form>
-        </div>
-    </div>
-
-    <script>
-        // **********************************************************
-        // *** INSIRA SUA URL DO GOOGLE SCRIPT ABAIXO (DENTRO DAS ASPAS) ***
-        const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycby_MUG0l2rL4wGLLlC1LLUA9nPj573Ped26Hh7GiVkzaK78vRWGOWEcukWlvESFrFZvFQ/exec'; 
-        // **********************************************************
-
-        // LOGICA DO CARROSSEL
-        const imgs = document.querySelectorAll('.carousel img');
-        let cur = 0;
-        setInterval(() => {
-            imgs[cur].classList.remove('active');
-            cur = (cur + 1) % imgs.length;
-            imgs[cur].classList.add('active');
-        }, 5000);
-
-        // LOGICA DO CRONOMETRO
-        const target = new Date("Mar 15, 2026 23:59:59").getTime();
-        setInterval(() => {
-            const now = new Date().getTime();
-            const d = target - now;
-            if(d > 0) {
-                document.getElementById("days").innerText = Math.floor(d / 86400000);
-                document.getElementById("hours").innerText = Math.floor((d % 86400000) / 3600000);
-                document.getElementById("minutes").innerText = Math.floor((d % 3600000) / 60000);
-                document.getElementById("seconds").innerText = Math.floor((d % 60000) / 1000);
-            }
-        }, 1000);
-
-        // ABRE/FECHA MODAIS
-        function openModal(id) { document.getElementById(id).style.display = 'flex'; document.body.style.overflow = 'hidden'; }
-        function closeModal(id) { document.getElementById(id).style.display = 'none'; document.body.style.overflow = 'auto'; }
-
-        // CONFIGURA O MODAL DE INSCRIÇÃO COM BASE NA MODALIDADE
-        function openRegModal(mod, val) {
-            document.getElementById('regTitle').innerText = mod;
-            document.getElementById('regPrice').innerText = "R$ " + val;
-            document.getElementById('reg_modalidade').value = mod;
-            document.getElementById('reg_valor').value = val;
-            const dyn = document.getElementById('dynamic-inputs');
-            dyn.innerHTML = '';
-            
-            // Cria campo de Percurso dinamicamente
-            if(mod === 'Night Run') {
-                dyn.innerHTML = '<div class="form-group"><label>Percurso:</label><select id="dist_1" required><option value="Caminhada 3km">Caminhada 3km</option><option value="5km">5km</option><option value="10km">10km</option></select></div>';
-            } else if(mod === 'MTB Day') {
-                dyn.innerHTML = '<div class="form-group"><label>Percurso:</label><select id="dist_1" required><option value="35km">35km</option><option value="55km">55km</option></select></div>';
-            }
-            openModal('modalReg');
-        }
-
-        // MOSTRA/ESCONDE PIX
-        function checkPaymentMethod() {
-            document.getElementById('pixArea').style.display = (document.getElementById('reg_pagamento').value === 'Pix') ? 'block' : 'none';
-        }
-
-        // COPIA PIX
-        function copyPix() {
-            navigator.clipboard.writeText(document.getElementById('pixKey').innerText).then(() => alert("Copiado!"));
-        }
-
-        // ENVIO DO FORMULÁRIO (PLANILHA + WHATSAPP)
-        function sendRegistration(e) {
-            e.preventDefault();
-
-            const submitBtn = document.querySelector('#formReg button[type="submit"]');
-            const originalBtnText = submitBtn.innerText;
-            submitBtn.innerText = "Enviando...";
-            submitBtn.disabled = true;
-
-            // 1. Coleta os dados do HTML
-const modalidade = document.getElementById('reg_modalidade').value;
-    const valor = document.getElementById('reg_valor')
-        ? document.getElementById('reg_valor').value
-        : "0,00";
-
-    const lote = document.getElementById('reg_lote')
-        ? document.getElementById('reg_lote').value
-        : "Não informado";
-
-    const nome = document.getElementById('reg_nome').value;
-    const cpf = document.getElementById('reg_cpf').value;
-    const whats = document.getElementById('reg_whatsapp').value;
-    const nascimento = document.getElementById('reg_nascimento').value;
-    const equipe = document.getElementById('reg_equipe').value || "Sem Equipe";
-    const pag = document.getElementById('reg_pagamento').value;
-    const emerg = document.getElementById('reg_whatsemerg').value;            
-            // Verifica se existe o campo de percurso dinâmico
-            let percurso = "N/A";
-            const distInput = document.getElementById('dist_1');
-            if (distInput) {
-                percurso = distInput.value;
-            }
-
-// OBJETO (PRONTO PRA PLANILHA)
-    const formData = {
-        modalidade,
-        valor,
-        lote,
-        nome,
-        cpf,
-        whatsapp: whats,
-        nascimento,
-        equipe,
-        pagamento: pag,
-        emergencia: emerg,
-        percurso
-    };
-
-            // 3. Envia para o Google Sheets
-            fetch(GOOGLE_SCRIPT_URL, {
-                method: 'POST',
-                mode: 'no-cors', // Permite envio simples sem erro de CORS
-                headers: {
-                    'Content-Type': 'application/json'
-                },
-                body: JSON.stringify(formData)
-            })
-            .then(() => {
-                // SUCESSO: Monta a mensagem do WhatsApp
-                const msg = `NOVA INSCRIÇÃO: ${modalidade}
-                ---------------------------
-Lote: ${lote}
-Valor: R$ ${valor}
-Nome: ${nome}
-CPF: ${cpf}
-Data Nasc: ${nascimento}
-WhatsApp: ${whats}
-Emergência: ${emerg}
-Equipe: ${equipe}
-Percurso: ${percurso}
-                ---------------------------
-                *Enviar comprovante de Pagamento Via Whatsapp*`;
-                
-                // Abre o WhatsApp
-                window.open(`https://wa.me/5553999054506?text=${encodeURIComponent(msg)}`);
-                
-                // Reseta o formulário
-                alert("Enviar comprovante de Pagamento Via Whatsapp");
-                closeModal('modalReg');
-                document.getElementById('formReg').reset();
-            })
-            .catch(error => {
-                // ERRO: Ainda tenta abrir o WhatsApp como fallback
-                console.error('Erro:', error);
-                alert("Erro ao conectar com a planilha. Vamos tentar enviar pelo WhatsApp manualmente.");
-                window.open(`https://wa.me/5553999054506?text=Erro no sistema, inscrição manual: ${nome} - ${modalidade}`);
-            })
-            .finally(() => {
-                // Restaura o botão
-                submitBtn.innerText = originalBtnText;
-                submitBtn.disabled = false;
-            });
-        }
-
-        function sendSponsor(e) {
-            e.preventDefault();
-            const n = document.getElementById('sp_nome').value;
-            const em = document.getElementById('sp_empresa').value;
-            window.open(`https://wa.me/5553999054506?text=Tenho Interesse em patrocinar: ${n} - ${em}`);
-            closeModal('modalSponsor');
-        }
-    </script>
-</body>
+</div>  </body>  
 </html>
